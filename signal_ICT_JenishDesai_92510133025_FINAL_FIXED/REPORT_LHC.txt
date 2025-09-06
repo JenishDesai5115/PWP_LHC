@@ -1,0 +1,1 @@
+Add screenshots for: local wheel install, TestPyPI upload, install from TestPyPI, GitHub link.
